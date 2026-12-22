@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #0d0d0f;
+  --color-charcoal: #17171b;
+  --color-onyx: #222228;
+  --color-alabaster: #faf9f6;
+  --color-linen: #f3f1ec;
+  --color-hairline: #e5e1d8;
+  --color-gold: #b8933f;
+  --color-gold-deep: #8a681c;
+  --color-gold-soft: #efe6d1;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  button:not(:disabled),
+  a[href],
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/* Subtle custom scrollbars for obsidian sidebar and wide tables */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(184, 147, 63, 0.28);
+  border-radius: 9999px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: rgba(184, 147, 63, 0.5);
+}
+
+/* Print-friendly luxury styling */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

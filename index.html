@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NJ STORE — Luxury Fashion &amp; Admin Panel</title>
+    <meta name="description" content="Luxury fashion e-commerce storefront and secure administrator dashboard for NJ STORE with RWF analytics, inventory control, order fulfillment, bespoke requests, and SQLite persistence." />
+    <meta property="og:title" content="NJ STORE — Luxury Fashion &amp; Admin Panel" />
+    <meta property="og:description" content="Luxury fashion e-commerce storefront and secure administrator dashboard for NJ STORE with RWF analytics, inventory control, order fulfillment, bespoke requests, and SQLite persistence." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try {
+        if (localStorage.getItem('njstore_theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-[#FAF9F6] text-[#141416] dark:bg-[#0D0D0F] dark:text-[#FAF9F6] antialiased selection:bg-[#B8933F]/25 selection:text-[#141416] dark:selection:text-[#FAF9F6] transition-colors duration-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

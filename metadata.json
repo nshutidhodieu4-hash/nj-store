@@ -1,0 +1,6 @@
+{
+  "name": "NJ STORE",
+  "description": "Luxury fashion e-commerce storefront and secure administrator dashboard for NJ STORE with RWF analytics, inventory control, order fulfillment, bespoke requests, and SQLite persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
